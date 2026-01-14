@@ -225,4 +225,3 @@ php bin/phpunit tests/Unit
 ✅ La documentation est complète et claire
 ✅ Le code de test est bien organisé et maintenable
 
-Le projet Biblios est prêt pour l'évaluation ECF.
